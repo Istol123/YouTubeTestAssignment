@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="UI Test Suite" verbose="1" parallel="false">
+    <listeners>
+        <listener class-name="utils.TestListeners"/>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <test name="YoutubeTest">
+        <classes>
+            <class name="tests.YouTubeTests"/>
+        </classes>
+    </test>
+</suite>
